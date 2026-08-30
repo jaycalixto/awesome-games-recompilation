@@ -34,3 +34,4 @@ Accepting contributions, just open a Pull Request
 # More info about recompilated and decompilated games
 
 * [List of unofficial ports @ pcgamingwiki](https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports)
+* [awesome-unofficial-pc-ports](https://github.com/Sebastrion/awesome-unofficial-pc-ports)
