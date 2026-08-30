@@ -3,19 +3,20 @@ List of awesome recompilation or decompilation of games.
 Accepting contributions, just open a Pull Request
 
 # Nintendo 64
-| Game | Recomp | Repository | Website | Released |
-| ---- | ------ | ---------- | ------- | - |
-| Donkey Kong 64 | DK64 Rekongpiled | [Repository](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | [Website](https://dk64recomp.com/) | ✅ |
+| Game | Project/Repo | Website | Released |
+| ---- | ---------- | ------- | - |
+| Donkey Kong 64 | [DK64 Rekongpiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | [Website](https://dk64recomp.com/) | ✅ |
+| Star Fox 64 | [Starfox64Recomp](https://gitlab.com/sonicdcer/Starfox64Recomp) | - | ✅ |
 
 # Nintendo Gamecube
-| Game | Recomp | Repository | Website | Released |
-| ---- | ------ | ---------- | ------- | - |
-| Legend of Zelda, The: Twilight Princess | Dusklight | [Website](https://twilitrealm.dev/) | [Repository](https://github.com/TwilitRealm/dusklight) | ✅ |
+| Game | Repository | Website | Released |
+| ---- | ---------- | ------- | - |
+| Legend of Zelda, The: Twilight Princess | [Dusklight](https://twilitrealm.dev/) | [Repository](https://github.com/TwilitRealm/dusklight) | ✅ |
 
 # Xbox 360
-| Game | Recomp | Repository | Website | Released |
-| ---- | ------ | ---------- | ------- | - |
-| Blue Dragon | re:Blue | [Repository](https://github.com/zolaware/reblue) | - | ✅ |
-| Eternal Sonata | Eternal Sonata: Reprise | [Repository](https://github.com/birabittoh/EternalSonataReprise) | - | ✅ |
+| Game | Repository | Website | Released |
+| ---- | ---------- | ------- | - |
+| Blue Dragon | [re:Blue](https://github.com/zolaware/reblue) | - | ✅ |
+| Eternal Sonata | [Eternal Sonata: Reprise](https://github.com/birabittoh/EternalSonataReprise) | - | ✅ |
 
 
