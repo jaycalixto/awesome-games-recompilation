@@ -7,13 +7,23 @@ Accepting contributions, just open a Pull Request
 | ---- | ---------- | ------- | - |
 | Donkey Kong 64 | [DK64 Rekongpiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | [DK64 Rekongpiled Website](https://dk64recomp.com/) | ✅ |
 | Legend of Zelda, The: Majora's Mask | [Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) | - | ✅ |
+| Mario Kart 64 | [SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart) | [SpaghettiKart website](https://harbourmasters.github.io/SpaghettiKart/) | ✅ |
+| Perfect Dark | [Perfect Dark port](https://github.com/perfect-dark-pc-port/perfect_dark) | - | ✅ |
 | Star Fox 64 | [Starfox64Recomp](https://gitlab.com/sonicdcer/Starfox64Recomp) | - | ✅ |
 | Star Fox 64 | [Starship](https://github.com/HarbourMasters/Starship) | - | ✅ |
+| Super Mario 64 | [Ghostship](https://github.com/HarbourMasters/Ghostship) | - | ✅ | 
 
 # Nintendo Gamecube
 | Game | Repository | Website | Released |
 | ---- | ---------- | ------- | - |
 | Legend of Zelda, The: Twilight Princess | [Dusklight](https://github.com/TwilitRealm/dusklight) | [Dusklight website](https://twilitrealm.dev/) | ✅ |
+
+# Playstation
+| Game | Repository | Website | Released |
+| ---- | ---------- | ------- | - |
+| Driver 2 | [REDRIVER2](https://github.com/OpenDriver2/REDRIVER2) | [REDRIVER2 website](https://opendriver2.github.io/) | ✅ |
+| Legend of Dragoon | [Severed Chains](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) | [Severed Chains website](https://legendofdragoon.org/projects/severed-chains) | ✅ |
+| WipeOut | [WipeOut Phantom Edition](https://github.com/wipeout-phantom-edition/wipeout-phantom-edition) | - | ✅ |
 
 # Xbox 360
 | Game | Repository | Website | Released |
