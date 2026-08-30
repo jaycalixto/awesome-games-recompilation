@@ -1,5 +1,5 @@
 # Awesome Games Recompilation
-List of awesome recompilation of games.
+List of awesome recompilation or decompilation of games.
 Accepting contributions, just open a Pull Request
 
 # Released
@@ -18,5 +18,9 @@ Accepting contributions, just open a Pull Request
 ### Blue Dragon
 #### re:Blue
 [Repository](https://github.com/zolaware/reblue)
+
+### Eternal Sonata
+#### Eternal Sonata: Reprise
+[Repository](https://github.com/birabittoh/EternalSonataReprise)
 
 # Unfinished
