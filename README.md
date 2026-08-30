@@ -6,7 +6,9 @@ Accepting contributions, just open a Pull Request
 | Game | Project/Repo | Website | Released |
 | ---- | ---------- | ------- | - |
 | Donkey Kong 64 | [DK64 Rekongpiled](https://github.com/Rainchus/Donkey-Kong-64-Recompiled) | [Website](https://dk64recomp.com/) | ✅ |
+| Legend of Zelda, The: Majora's Mask | [Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) | - | ✅ |
 | Star Fox 64 | [Starfox64Recomp](https://gitlab.com/sonicdcer/Starfox64Recomp) | - | ✅ |
+| Star Fox 64 | [Starship](https://github.com/HarbourMasters/Starship) | - | ✅ |
 
 # Nintendo Gamecube
 | Game | Repository | Website | Released |
