@@ -36,6 +36,7 @@ Accepting contributions, just open a Pull Request
 | ---- | ---------- | ------- |:-:|
 | Chronicles of the Early Tang | [Keypad Era](https://github.com/xianliflc/java_port_games) | [Play](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html) | ✅ |
 | Netherworld Chronicle: The Witch's Tale | [Keypad Era](https://github.com/xianliflc/java_port_games) | [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) | ✅ |
+| Hammer of the War God: Darkness Revived | [Keypad Era](https://github.com/xianliflc/java_port_games) | [Play](https://xianliflc.github.io/java_port_games/zhanshen/play/index.en.html) | ✅ |
 
 # More info about recompilated and decompilated games
 
